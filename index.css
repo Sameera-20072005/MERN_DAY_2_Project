@@ -1,0 +1,131 @@
+body {
+    background-color: #E6E6FA;
+    font-family: "Times New Roman", serif;
+    font-size: 20px;
+    margin: 50px 50px;
+    padding: 0;
+}
+.page-container {
+    margin-left: 50px;
+    margin-right: 50px;
+    margin: 40px;
+    padding: 40px;              
+    background-color: #E6E6FA;
+    box-sizing: border-box;        
+}
+header h1, header h2 {
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4B0082;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: #d8b3ff;
+}
+
+.center-vertical {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 350px;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    margin-top: 50px;
+    text-align: center;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.button-row {
+    margin-top: 15px;
+}
+
+.button-row input {
+    margin: 0 10px;
+    background-color: #9b59b6;
+    color: white;
+    font-size: 22px;
+    font-family: "Times New Roman", serif;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.button-row input:hover {
+    background-color: #8548a0;
+}
+
+.workouts {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+.workouts figure {
+    text-align: center;
+}
+
+.workouts img {
+    width: 250px;
+    height: 200px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+table {
+    margin-left: 100px;
+    margin-right: 100px;
+    width: 60%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+.bmi {
+    margin-left: 100px;
+    margin-right: 100px;
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+th {
+    background-color: #ffb3da;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    background-color: #ffe6f3;
+}
+
+footer {
+    text-align: center;  
+    margin-top: 40px;
+    padding: 20px 0;
+}
